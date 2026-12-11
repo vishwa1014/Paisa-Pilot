@@ -1,31 +1,52 @@
-# Paisa-Pilot
-PaisaPilot — Personal Finance Tracker
-PaisaPilot is a browser-based personal finance and budget tracking application. It helps users record income and expenses, organize spending into categories, track monthly budgets, monitor savings goals, and review simple spending insights.
+# PaisaPilot – Personal Finance Tracker
 
-Features
-Overview dashboard: Displays all-time net balance, selected-month income and spending, saving rate, six-month spending chart, category totals, and recent activity.
-Money activity: Add, search, filter, edit, delete, and export transaction records.
-Budget planner: Set monthly limits for expense categories and view progress.
-Budget alerts: Side notifications appear when category spending reaches 50%, 80%, and 100% of its limit.
-Savings goals: Create targets, update saved amounts, and view progress.
-Smart insights: Rule-based observations based on recorded spending and budgets.
-CSV import: Import transaction rows, preview them, review suggested categories, and skip possible duplicates.
-Bank / UPI SMS parsing: Paste transaction messages to extract likely amount, merchant, date, and debit/credit direction. Review parsed entries before importing.
-Keyword-based auto-categorization: Suggests categories from transaction descriptions and remembers user corrections in the current browser.
-CSV export: Download transactions for backup or spreadsheet use.
-Technology
-HTML, CSS, JavaScript, browser LocalStorage, CSV, and JSON.
+## About the Project
 
-Run locally
-Clone or download this repository.
-Open index.html in Google Chrome, Microsoft Edge, or another modern browser.
-Add a transaction or import a sample CSV.
-No package installation, Python setup, backend server, or database configuration is required.
+PaisaPilot is a personal finance management web application designed to help users track their income, expenses, budgets, and savings in one place. It provides a simple and user-friendly dashboard to monitor financial activities, manage spending habits, and make better financial decisions.
 
-Data storage and privacy
-Transactions, budgets, goals, and learned category corrections are stored in the current browser using LocalStorage. The application does not upload data to a server or connect to bank accounts. Data is not automatically synced between browsers or devices. Clearing browser site data can remove locally stored information.
+## Features
 
-Use sample or masked financial data. Never paste OTPs, PINs, passwords, or full account numbers.
+- **Dashboard:** View an overview of income, expenses, balance, and financial activities.
+- **Transaction Management:** Add, edit, delete, and track income and expenses.
+- **Budget Planner:** Set monthly budgets and monitor spending.
+- **Savings Goals:** Create and track personal savings goals.
+- **Smart Insights:** Get insights into spending patterns and financial habits.
+- **CSV Import/Export:** Import and export transaction data using CSV files.
+- **SMS Parsing:** Parse supported transaction SMS messages to help record financial activities.
+- **Data Storage:** Save financial information locally using browser LocalStorage.
 
-Project scope
-PaisaPilot is a frontend prototype for personal expense tracking and budget awareness. SMS parsing and category suggestions use heuristic rules and should be checked by the user before importing. Smart Insights are rule-based; the project does not use an AI model or direct bank integration.
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- LocalStorage
+- CSV and JSON
+
+## How to Run Locally
+
+1. Clone or download this repository.
+2. Open the project folder.
+3. Locate the `index.html` file.
+4. Open it in your web browser.
+5. Start managing your personal finances.
+
+## Data Storage and Privacy
+
+PaisaPilot uses browser LocalStorage to store financial information locally. This allows users to access their saved data in the same browser without requiring a traditional backend database.
+
+## Project Scope
+
+The project focuses on simplifying personal finance management through an easy-to-use interface. It helps users understand their spending habits, maintain budgets, track savings, and manage their financial activities efficiently.
+
+## Future Enhancements
+
+- User authentication and cloud synchronization.
+- Advanced financial reports and visualizations.
+- Improved expense categorization.
+- Recurring transaction management.
+- Enhanced financial analytics.
+
+## Conclusion
+
+PaisaPilot aims to make personal finance management easier and more organized by providing essential financial tracking tools in a single web application.
